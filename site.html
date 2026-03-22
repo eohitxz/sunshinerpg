@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Sunshine RPG - Login</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    height: 100vh;
+
+    /* NOVO FUNDO COM IMAGEM */
+    background: url('https://i.supaimg.com/3f110417-0c7b-4721-a762-688950343ed5/c8bfa5e3-59af-4436-ad14-9cd8d7599029.png') no-repeat center center;
+    background-size: cover;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px;
+    overflow: hidden;
+    position: relative;
+}
+
+/* ESCURECER FUNDO (overlay) */
+body::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.35);
+    top: 0;
+    left: 0;
+    z-index: 0;
+}
+
+/* Nome do servidor */
+.server-name {
+    position: absolute;
+    top: 20px;
+    left: 50px;
+    font-size: 28px;
+    font-weight: bold;
+    color: #fff;
+    z-index: 2;
+}
+
+/* Caixa login */
+.login-box {
+    background: rgba(255,255,255,0.95);
+    width: 340px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0px 0px 30px rgba(0,0,0,0.4);
+    z-index: 2;
+}
+
+.login-box h2 {
+    color: #000;
+    margin-bottom: 10px;
+}
+
+.login-box p {
+    color: #555;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+label {
+    font-size: 13px;
+    color: #333;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 15px 0;
+    border: none;
+    border-radius: 8px;
+    background: #f1f1f1;
+}
+
+/* Botão */
+button {
+    width: 100%;
+    padding: 12px;
+    background: #000;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #222;
+}
+
+/* Texto baixo */
+.extra {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 13px;
+}
+
+.extra a {
+    color: #000;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* PERSONAGEM GRANDE */
+.character {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    height: 95vh;
+    max-height: 900px;
+    z-index: 1;
+    filter: drop-shadow(0px 0px 40px rgba(0,0,0,0.6));
+}
+
+</style>
+
+</head>
+<body>
+
+<div class="server-name">Sunshine RPG</div>
+
+<div class="login-box">
+    <h2>Bem-vindo ao UCP</h2>
+    <p>Insira suas credenciais de login</p>
+
+    <form>
+        <label>Usuário:</label>
+        <input type="text" placeholder="Ex: Xerife HitXz">
+
+        <label>Senha:</label>
+        <input type="password" placeholder="Digite sua senha">
+
+        <button type="submit">Entrar</button>
+    </form>
+
+    <div class="extra">
+        Não registrado? <a href="#">Crie uma conta</a>
+    </div>
+</div>
+
+<!-- PERSONAGEM -->
+<img class="character" src="https://i.supaimg.com/3f110417-0c7b-4721-a762-688950343ed5/0e96ddc5-a9ef-4625-8905-86583b362054.png">
+
+</body>
+</html>
